@@ -1,0 +1,344 @@
+
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fazle Nur | Personal Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #090909;
+    color: #f5f5f5;
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+}
+
+:root {
+    --gold: #d4af37;
+    --black: #090909;
+    --light: #c9c9c9;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background: rgba(9,9,9,.96);
+    border-bottom: 1px solid #292929;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    z-index: 100;
+}
+
+.logo {
+    color: var(--gold);
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+section {
+    padding: 85px 9%;
+    scroll-margin-top: 75px;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: radial-gradient(circle at center, #252014, #090909 65%);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 68px);
+    margin: 15px 0;
+}
+
+.gold {
+    color: var(--gold);
+}
+
+.hero p {
+    color: var(--light);
+    max-width: 650px;
+    margin: auto;
+}
+
+.tagline {
+    color: var(--gold);
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    text-decoration: none;
+    border-radius: 5px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: var(--gold);
+    color: black;
+}
+
+.section-title {
+    text-align: center;
+    color: var(--gold);
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.content {
+    max-width: 850px;
+    margin: auto;
+    color: var(--light);
+}
+
+.content p {
+    margin-bottom: 18px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #151515;
+    border: 1px solid #303030;
+    border-radius: 10px;
+    padding: 28px;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+}
+
+.card h3 {
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: var(--light);
+}
+
+.contact {
+    text-align: center;
+    background: #111;
+}
+
+.contact a {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #999;
+    border-top: 1px solid #292929;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 12px;
+    }
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+    section {
+        padding: 65px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">FAZLE NUR</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#journey">Journey</a>
+        <a href="#interests">Interests</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <div class="tagline">WELCOME TO MY PERSONAL WEBSITE</div>
+        <h1>Hello, I'm <span class="gold">Fazle Nur</span></h1>
+        <p>
+            Dreamer | Future Entrepreneur | Creative Thinker
+            <br>
+            নিজের স্বপ্নকে বাস্তবে রূপ দেওয়ার পথে
+            আমার যাত্রা কেবল শুরু।
+        </p>
+        <a href="#about" class="btn">Explore My World</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="content">
+        <p>
+            আমি একজন স্বপ্নবাজ ও উদ্যোগী তরুণ।
+            নতুন কিছু শেখা, সৃজনশীল কাজ করা এবং
+            নিজের দক্ষতা দিয়ে নতুন কিছু তৈরি করতে ভালোবাসি।
+        </p>
+        <p>
+            আমার স্বপ্নের একটি অংশ হলো FAZORA।
+            এটি আমার নিজস্ব একটি Fashion Brand গড়ে
+            তোলার পরিকল্পনা। আমি চাই নিজস্ব ডিজাইন,
+            মান ও স্টাইলের মাধ্যমে একটি আলাদা পরিচিতি তৈরি করতে।
+        </p>
+        <p>
+            পাশাপাশি Siraj House Builder-এর সঙ্গেও যুক্ত আছি।
+            এটি আমাদের পরিবারের বাড়ি নির্মাণের উদ্যোগ।
+            মানুষের স্বপ্নের বাড়ি নির্মাণের কাজে সহযোগিতা
+            করা এবং এই উদ্যোগকে এগিয়ে নেওয়া আমার কাছে গুরুত্বপূর্ণ।
+        </p>
+        <p>
+            আমার লক্ষ্য নিজের যোগ্যতায় প্রতিষ্ঠিত হওয়া,
+            পরিবারের পাশে দাঁড়ানো এবং নিজের কাজের মাধ্যমে
+            একটি সুন্দর পরিচয় তৈরি করা।
+        </p>
+    </div>
+</section>
+
+<section id="journey">
+    <h2 class="section-title">My Journey</h2>
+    <div class="content">
+        <p>
+            আমার পথচলা শুরু হয়েছে নিজের জন্য একটি
+            আলাদা পরিচয় তৈরি করার স্বপ্ন থেকে।
+            আমি সবসময় নতুন কিছু শেখার এবং নিজের
+            চিন্তাভাবনাকে বাস্তবে রূপ দেওয়ার চেষ্টা করি।
+        </p>
+        <p>
+            ওয়েবসাইট তৈরি, ডিজিটাল মার্কেটিং,
+            ব্র্যান্ডিং ও ব্যবসা সম্পর্কে শেখার আগ্রহ
+            আমাকে নতুন নতুন অভিজ্ঞতার দিকে নিয়ে যাচ্ছে।
+        </p>
+        <p>
+            প্রতিটি নতুন অভিজ্ঞতা আমাকে আরও কিছু শেখায়।
+            আমি জানি, সামনে অনেক পথ বাকি।
+            কিন্তু আমি থেমে থাকতে চাই না।
+        </p>
+    </div>
+</section>
+
+<section id="interests">
+    <h2 class="section-title">My Interests</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Technology</h3>
+            <p>ওয়েবসাইট তৈরি, প্রযুক্তি ও নতুন ডিজিটাল দক্ষতা শেখা।</p>
+        </div>
+        <div class="card">
+            <h3>Fashion & Design</h3>
+            <p>নতুন পোশাকের ডিজাইন, ফ্যাশন ও ব্র্যান্ডিং।</p>
+        </div>
+        <div class="card">
+            <h3>Digital Marketing</h3>
+            <p>সোশ্যাল মিডিয়া, কনটেন্ট তৈরি ও অনলাইন প্রচারণা।</p>
+        </div>
+        <div class="card">
+            <h3>Entrepreneurship</h3>
+            <p>নতুন ব্যবসার ধারণা, পরিকল্পনা ও উদ্যোগ তৈরি।</p>
+        </div>
+        <div class="card">
+            <h3>Creative Work</h3>
+            <p>সৃজনশীল চিন্তা ও নতুন কিছু তৈরি করা।</p>
+        </div>
+        <div class="card">
+            <h3>Learning</h3>
+            <p>প্রতিদিন নতুন কিছু শেখা এবং নিজেকে উন্নত করা।</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>FAZORA</h3>
+            <p><b>Fashion & Clothing Brand</b></p>
+            <p>
+                একটি আধুনিক ও প্রিমিয়াম Clothing Brand
+                গড়ে তোলার স্বপ্ন। নিজস্ব ডিজাইন ও স্টাইলের
+                মাধ্যমে আলাদা পরিচিতি তৈরি করাই লক্ষ্য।
+            </p>
+        </div>
+        <div class="card">
+            <h3>Siraj House Builder</h3>
+            <p><b>House Construction</b></p>
+            <p>
+                পরিবারের বাড়ি নির্মাণের উদ্যোগকে আরও
+                পরিচিত ও সুসংগঠিত করে তোলা এবং
+                মানুষের স্বপ্নের বাড়ি নির্মাণে সহযোগিতা করা।
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="content">
+        <p>আমার সঙ্গে যোগাযোগ করতে চাইলে নিচের মাধ্যমগুলো ব্যবহার করতে পারো।</p>
+        <p>Facebook: <a href="#" target="_blank">Add Your Facebook Link</a></p>
+        <p>Instagram: <a href="#" target="_blank">Add Your Instagram Link</a></p>
+        <p>TikTok: <a href="#" target="_blank">Add Your TikTok Link</a></p>
+        <p>Email: <a href="mailto:your@email.com">Add Your Email</a></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Fazle Nur. All Rights Reserved.</p>
+    <p class="gold">Building My Identity, One Dream at a Time.</p>
+</footer>
+
+</body>
+</html>
